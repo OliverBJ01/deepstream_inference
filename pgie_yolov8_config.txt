@@ -1,0 +1,35 @@
+[property]
+gpu-id=0
+network-mode=2
+onnx-file=/home/bernard/CLionProjects/ds_perception/yolov8s_DAT_noqdq.onnx
+model-engine-file=/home/bernard/CLionProjects/ds_perception/yolov8s_DAT_noqdq.onnx_b1_gpu0_fp16.engine
+labelfile-path=/home/bernard/CLionProjects/ds_perception/coco_labels.txt
+gie-unique-id=1
+
+#get this from Netron
+output-blob-names=166
+
+process-mode=1
+network-type=0
+cluster-mode=2
+maintain-aspect-ratio=1
+net-scale-factor=0.00392156862745098
+batch-size=1
+custom-lib-path=/home/bernard/CLionProjects/ds_perception/libnvdsinfer_custom_impl_Yolo.so
+parse-bbox-func-name=NvDsInferParseCustomYoloV8
+num-detected-classes=80
+interval=2
+# 0 = Run every frame (Heavy)
+# 3 = Run every 4th frame (Huge GPU savings)
+
+
+[class-attrs-all]
+pre-cluster-threshold=0.6
+nms-iou-threshold=0.45
+
+[user-meta-data]
+network-type=yolo
+yolo-version=v8
+num-classes=80
+net-width=640
+net-height=640

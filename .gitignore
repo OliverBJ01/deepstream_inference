@@ -1,0 +1,18 @@
+# CLion / CMake Artifacts
+cmake-build-debug/
+cmake-build-release/
+.idea/
+.vscode/
+build/
+*.swp
+
+# DeepStream Generated Files (TOO BIG FOR GITHUB)
+*.engine
+*.trt
+
+# Optional: Ignore huge video files if you don't want to upload them
+# *.mp4
+# *.h265
+
+# System junk
+.DS_Store
